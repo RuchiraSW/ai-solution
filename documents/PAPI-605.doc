@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>[#PAPI-605] Data consistancy testing results</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://peakadventuretravel.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <b><a id="parent_issue_summary" href="https://peakadventuretravel.atlassian.net/browse/CAPI-420">25Q3 PAPI</a></b>
+                <span style="font-size: 9px">(<a id="parent_issue_key" href="https://peakadventuretravel.atlassian.net/browse/CAPI-420">CAPI-420</a>)</span>
+                <h3 class="formtitle"><img src="https://peakadventuretravel.atlassian.net/images/icons/link_out_bot.gif" width="16" height="16" />
+                        [PAPI-605]&nbsp;<a href="https://peakadventuretravel.atlassian.net/browse/PAPI-605">Data consistancy testing results</a>
+            <span class="subText">
+               Created: 30/Jun/25                   &nbsp;Updated: 16/Mar/26
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Status:</b></td>
+        <td width="80%">In Progress</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Project:</b></td>
+        <td width="80%"><a href="https://peakadventuretravel.atlassian.net/secure/BrowseProject.jspa?id=13508">Product API</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Components:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Affects versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Fix versions:</b></td>
+            <td>
+                            None
+                </td>
+    </tr>
+    
+    
+            <td width="20%"><b>Parent:</b></td>
+        <td width="80%"><a href="https://peakadventuretravel.atlassian.net/browse/CAPI-420">25Q3 PAPI</a></td>
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Type:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Task
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Priority:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Major
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Reporter:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                id="word_reporter_712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af92c51df-0660-451a-9499-e13bce9ff037">
+                    Mohamed Irshad
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Assignee:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:802b0eef-b498-4acf-8f51-cde24a7837e6"
+                id="word_assignee_712020:802b0eef-b498-4acf-8f51-cde24a7837e6"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A802b0eef-b498-4acf-8f51-cde24a7837e6">
+                    Isuri Amarasekara
+                </a>
+
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolution:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Unresolved
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votes:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Labels:</b>
+        </td>
+        <td id="labels-97946-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            None
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Remaining Estimate:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Time Spent:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Original estimate:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Not Specified
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+            <tr>
+            <td bgcolor="#f0f0f0" width="20%" valign="top">
+                <b>Issue links:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" class="noPadding">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%" class="blank">
+                                            <tr>
+                            <td colspan="4" bgcolor="#f0f0f0">
+                                <b>Blocks</b><br/>
+                            </td>
+                        </tr>
+                                                                <tr>
+            <td>
+                is blocked by
+            </td>
+            <td>
+                <a href="https://peakadventuretravel.atlassian.net/browse/PAPI-552">
+                     PAPI-552                 </a>
+            </td>
+            <td>
+                Design: Create a data-consistency che...
+            </td>
+            <td>
+                Closed
+            </td>
+        </tr>
+                                        </table>
+            </td>
+        </tr>
+    
+
+
+    
+                        <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>Sprint:</b></td>
+                <td id="customfield_10006-97946-value" class="value" bgcolor="#ffffff" width="80%">PAPI: Q4 Sprint 3, PAPI: Q1 Sprint 5, PAPI: Q3 Sprint 5, CAPI 25Q3S3 Daredevil</td>
+            </tr>
+                                <tr>
+                <td bgcolor="#f0f0f0" width="20%" valign="top"><b>RunOrGrow:</b></td>
+                <td id="customfield_12497-97946-value" class="value" bgcolor="#ffffff" width="80%">    Grow the Business
+</td>
+            </tr>
+            </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Description</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p>Following successful data consistency validation in the DEV and UAT environments, the same <b>Product (Trip) Data Integrity &amp; Consistency</b> verification process must be carried out in the <b>Production environment</b>. The goal is to validate whether all product-related data (including child data such as itineraries, policies, departures, related products, and prices) is fully synchronized and consistent between <b>Starship/Elements</b> and <b>Product API Production DB</b>.</p>
+
+<p>This test will ensure there are no missing or partial data issues prior to go-live or UAT sign-off.</p>
+
+<hr />
+
+<h3><a name="%F0%9F%A7%AATestScope%3A"></a>🧪 <b>Test Scope:</b></h3>
+
+<p>The following must be verified in the Production environment:</p>
+
+<ol>
+	<li>Product Count – Match between Starship-published and Product API</li>
+	<li>Itineraries – Present for all products</li>
+	<li>Cancellation Policies – Attached per product</li>
+	<li>Related Products – Properly mapped with updated timestamps</li>
+	<li>Departures &amp; Room Options – Match against valid saleable products</li>
+	<li>Price Records – Validate all products return expected pricing (default &amp; promo)</li>
+</ol>
+
+
+<hr />
+
+<h3><a name="%E2%9C%85Tasks%3A"></a>✅ <b>Tasks:</b></h3>
+
+<ul>
+	<li>Refer to the <a href="https://peakadventuretravel.atlassian.net/wiki/spaces/API1/pages/986808490/QA+Verification+Product+Trip+Data+Integrity+Consistency" class="external-link" rel="nofollow noreferrer">QA Verification Guideline on Confluence</a></li>
+	<li>Run validation scripts/queries against the <b>Production DB</b></li>
+	<li>Identify and document any discrepancies or missing data</li>
+	<li>Summarize findings (counts, types of issues, root causes if known)</li>
+	<li>Coordinate with Data Engineering or Platform teams if re-sync is required</li>
+	<li>Provide update in the JIRA ticket or Confluence with verification results</li>
+</ul>
+
+
+<hr />
+
+<h3><a name="%F0%9F%93%8CAcceptanceCriteria%3A"></a>📌 <b>Acceptance Criteria:</b></h3>
+
+<ul>
+	<li>All checkpoints from the Confluence verification guide completed</li>
+	<li>All counts and comparison results documented in the linked Confluence page</li>
+	<li>Any data gaps or mismatches escalated with action steps</li>
+	<li>Signoff from QA confirming production consistency</li>
+</ul>
+
+
+
+
+<p><b>Note:</b> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af92c51df-0660-451a-9499-e13bce9ff037" class="user-hover" rel="712020:f92c51df-0660-451a-9499-e13bce9ff037" data-account-id="712020:f92c51df-0660-451a-9499-e13bce9ff037" accountid="712020:f92c51df-0660-451a-9499-e13bce9ff037" rel="noreferrer">Mohamed Irshad</a>  <b>might need support on this by the Team Gravity/Nova and QA Resources.</b> </p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Comments</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%" class="grid" style="margin: 0;">
+                <tr id="comment-header-167463"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:163cb156-a5f2-40c2-bcc9-23f3260f055c"
+                id="word_commented_712020:163cb156-a5f2-40c2-bcc9-23f3260f055c"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A163cb156-a5f2-40c2-bcc9-23f3260f055c">
+                    Nisma Magdon Ismail
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">16/Jul/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-167463"><td bgcolor="#ffffff">
+            <p><a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3" class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" data-account-id="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" accountid="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" rel="noreferrer">Banuka Nayanajith</a> please provide the scripts and more details on this ticket to conduct the test.</p>
+        </td></tr>
+                <tr id="comment-header-168968"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                id="word_commented_712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af92c51df-0660-451a-9499-e13bce9ff037">
+                    Mohamed Irshad
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">29/Jul/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-168968"><td bgcolor="#ffffff">
+            <p>hi <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3" class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" data-account-id="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" accountid="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" rel="noreferrer">Banuka Nayanajith</a> . have you had the time to draft out the testing plan for this ?</p>
+        </td></tr>
+                <tr id="comment-header-170537"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                id="word_commented_712020:f92c51df-0660-451a-9499-e13bce9ff037"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af92c51df-0660-451a-9499-e13bce9ff037">
+                    Mohamed Irshad
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">12/Aug/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-170537"><td bgcolor="#ffffff">
+            <p>Hi <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A397c01c0-7e02-4156-a68c-565a8c968066" class="user-hover" rel="712020:397c01c0-7e02-4156-a68c-565a8c968066" data-account-id="712020:397c01c0-7e02-4156-a68c-565a8c968066" accountid="712020:397c01c0-7e02-4156-a68c-565a8c968066" rel="noreferrer">Former user</a>  ,<br/>
+Following our discussion on this matter, please discuss the plan for this test with Ruchira </p>
+        </td></tr>
+                <tr id="comment-header-171397"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:163cb156-a5f2-40c2-bcc9-23f3260f055c"
+                id="word_commented_712020:163cb156-a5f2-40c2-bcc9-23f3260f055c"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A163cb156-a5f2-40c2-bcc9-23f3260f055c">
+                    Nisma Magdon Ismail
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">19/Aug/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-171397"><td bgcolor="#ffffff">
+            <p>To be moved to PAPI board</p>
+        </td></tr>
+                <tr id="comment-header-171545"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:397c01c0-7e02-4156-a68c-565a8c968066"
+                id="word_commented_712020:397c01c0-7e02-4156-a68c-565a8c968066"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A397c01c0-7e02-4156-a68c-565a8c968066">
+                    Former user (Inactive)
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">20/Aug/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-171545"><td bgcolor="#ffffff">
+            <p> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Af92c51df-0660-451a-9499-e13bce9ff037" class="user-hover" rel="712020:f92c51df-0660-451a-9499-e13bce9ff037" data-account-id="712020:f92c51df-0660-451a-9499-e13bce9ff037" accountid="712020:f92c51df-0660-451a-9499-e13bce9ff037" rel="noreferrer">Mohamed Irshad</a> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3" class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" data-account-id="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" accountid="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" rel="noreferrer">Banuka Nayanajith</a>What is the priority of this task?</p>
+        </td></tr>
+                <tr id="comment-header-181174"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3"
+                id="word_commented_712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3">
+                    Banuka Nayanajith
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">04/Nov/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-181174"><td bgcolor="#ffffff">
+            <p><a href="https://peakadventuretravel.atlassian.net/jira/people/team/e4655d18-bc99-458e-8d4d-b2c677278b7a?ref=jira$&amp;src=issue" class="external-link" rel="nofollow noreferrer">Marcren</a> (<a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=70121%3A8545be32-af3f-4305-b935-9152153633e2" class="user-hover" rel="70121:8545be32-af3f-4305-b935-9152153633e2" data-account-id="70121:8545be32-af3f-4305-b935-9152153633e2" accountid="70121:8545be32-af3f-4305-b935-9152153633e2" rel="noreferrer">Mahren Allard</a> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=557058%3A69ae6ae0-fbc8-4fe5-acb8-573d5147b212" class="user-hover" rel="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" data-account-id="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" accountid="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" rel="noreferrer">Marc Wisniak</a>) I’ll moving this to backlog, even this is a quarter goal. We need to assign it to the new QA then move back. I’m removing this as this will impact our estimations. </p>
+
+<p>Need the support to assign the QA and bring back this ticket.</p>
+        </td></tr>
+                <tr id="comment-header-182227"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="70121:6a45e1aa-658b-4d03-ba68-b5dd85744b04"
+                id="word_commented_70121:6a45e1aa-658b-4d03-ba68-b5dd85744b04"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=70121%3A6a45e1aa-658b-4d03-ba68-b5dd85744b04">
+                    Prasanga Muhandiramge
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">10/Nov/25</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-182227"><td bgcolor="#ffffff">
+            <p><a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3" class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" data-account-id="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" accountid="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3" rel="noreferrer">Banuka Nayanajith</a> do we need to have this level of data consistency verification? It feels like we’ll be re-implementing a full data sync process all over to do this consistency check.</p>
+        </td></tr>
+                <tr id="comment-header-199642"><td bgcolor="#f0f0f0">
+            Comment by  
+                                                    
+                
+        
+            <a class="user-hover" rel="712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3"
+                id="word_commented_712020:ee6a52e0-5ba2-46a9-ae20-f4345beef6d3"
+                href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aee6a52e0-5ba2-46a9-ae20-f4345beef6d3">
+                    Banuka Nayanajith
+                </a>
+
+                                        <font size="-2">
+            [
+                <font color="#336699">07/Mar/26</font>
+
+                            ]
+            </font>
+
+        </td></tr>
+        <tr id="comment-body-199642"><td bgcolor="#ffffff">
+            <p><a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=70121%3A8545be32-af3f-4305-b935-9152153633e2" class="user-hover" rel="70121:8545be32-af3f-4305-b935-9152153633e2" data-account-id="70121:8545be32-af3f-4305-b935-9152153633e2" accountid="70121:8545be32-af3f-4305-b935-9152153633e2" rel="noreferrer">Mahren Allard</a>  <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=6305d0c0cf3340e8737f8b16" class="user-hover" rel="6305d0c0cf3340e8737f8b16" data-account-id="6305d0c0cf3340e8737f8b16" accountid="6305d0c0cf3340e8737f8b16" rel="noreferrer">Ruchira Weerakkody</a> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=557058%3A69ae6ae0-fbc8-4fe5-acb8-573d5147b212" class="user-hover" rel="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" data-account-id="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" accountid="557058:69ae6ae0-fbc8-4fe5-acb8-573d5147b212" rel="noreferrer">Marc Wisniak</a> I expect this has been <br/>
+already covered by QA team. </p>
+
+<p><a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=6305d0c0cf3340e8737f8b16" class="user-hover" rel="6305d0c0cf3340e8737f8b16" data-account-id="6305d0c0cf3340e8737f8b16" accountid="6305d0c0cf3340e8737f8b16" rel="noreferrer">Ruchira Weerakkody</a> <a href="https://peakadventuretravel.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3A802b0eef-b498-4acf-8f51-cde24a7837e6" class="user-hover" rel="712020:802b0eef-b498-4acf-8f51-cde24a7837e6" data-account-id="712020:802b0eef-b498-4acf-8f51-cde24a7837e6" accountid="712020:802b0eef-b498-4acf-8f51-cde24a7837e6" rel="noreferrer">Isuri Amarasekara</a>  can you verify ?</p>
+        </td></tr>
+            </table>
+Generated at Mon Mar 16 11:14:18 UTC 2026 by Ruchira Weerakkody using Jira 1001.0.0-SNAPSHOT#100291-rev:a186e209b494e623bc8cde22ac7f45e37bcce777.
+
+</body>
+</html>

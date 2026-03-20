@@ -1,0 +1,24 @@
+{
+  "name": "data-consistency-testing",
+  "version": "1.0.0",
+  "description": "PAPI-605 Data Consistency Testing Solution",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "ts-node src/app.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "mssql": "^9.0.0",
+    "pg": "^8.20.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/mssql": "^9.1.9",
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.18.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}

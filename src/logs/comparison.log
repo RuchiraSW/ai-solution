@@ -1,0 +1,248 @@
+
+========================================
+Comparison Log - 2026-03-20T09:41:17.413Z
+========================================
+
+SUMMARY:
+- Total MSSQL Records: 10
+- Total PostgreSQL Records: 10
+- Matched Records: 0
+- Unmatched MSSQL Records: 10
+- Unmatched PostgreSQL Records: 8
+- Errors: 0
+
+UNMATCHED MSSQL RECORDS (ProductCode):
+  - ZMSY
+  - ZMSF
+  - ZMSO
+  - AMSNC
+  - WMSK
+  - AMSB
+  - BMSI
+  - AMKR
+  - ZMSWC
+  - ZMSE
+
+UNMATCHED POSTGRESQL RECORDS (trip_code):
+  - BQMFA
+  - BQMA7
+  - BQMJI
+  - SBKG
+  - SBKH
+  - BQMS
+  - BQMI
+  - BQMSA
+
+
+========================================
+Comparison Log - 2026-03-20T09:42:37.881Z
+========================================
+
+SUMMARY:
+- Total MSSQL Records: 100
+- Total PostgreSQL Records: 100
+- Matched Records: 1
+- Unmatched MSSQL Records: 99
+- Unmatched PostgreSQL Records: 97
+- Errors: 0
+
+UNMATCHED MSSQL RECORDS (ProductCode):
+  - XMKP
+  - YKAR
+  - TKSV
+  - TVFA
+  - TKSKC
+  - XMRK
+  - XMRJ
+  - ZMSN
+  - XMSN
+  - ZMST
+  - SSRS
+  - TKSD
+  - TKSL
+  - TMFG
+  - TKSM
+  - TKSE
+  - TLRPC
+  - TISGC
+  - TMSYC
+  - TMSZC
+  - UBKAC
+  - UBKGC
+  - UBKEC
+  - UBOSC
+  - WBSIC
+  - TTSCC
+  - TTBWC
+  - TTRIC
+  - TTZEC
+  - TTRS
+  - TTBZC
+  - YBKZ
+  - UBOZ
+  - UBKC
+  - UBKD
+  - UBKJ
+  - YBSB
+  - UBSA
+  - UBOI
+  - UBOH
+  - UBOF
+  - UBOE
+  - YBOM
+  - YGAL-C
+  - XMSO
+  - UBAL-O
+  - UBOO
+  - YBOP
+  - HHSWC
+  - HHRM
+  - HHSN
+  - SCWP
+  - HHSK
+  - TKRR
+  - TKKU
+  - TVRN
+  - TVKT
+  - TKKHC
+  - CBFA
+  - TKKS
+  - GGSB
+  - CBKY
+  - CBSMC
+  - GGSBC
+  - SSRE
+  - SSRC
+  - SSRA
+  - SSRN
+  - SSRP
+  - GGHR-O
+  - GGHE-O
+  - SSOY
+  - SSKS
+  - SSRW
+  - HNXA
+  - CBSK
+  - HHSF
+  - HHSC
+  - HHRCC
+  - HHRS
+  - HHRR
+  - CJST
+  - CJSF
+  - HHKT
+  - HHKR
+  - SSAL-B
+  - GDOJC
+  - GDOW
+  - SSAS-B
+  - SSAV-O
+  - SSAP-B
+  - SSAY-B
+  - TVRH
+  - SSOG
+  - TKRS
+  - TKRDC
+  - TKRNC
+  - CBSW
+  - YBAE-C
+
+UNMATCHED POSTGRESQL RECORDS (trip_code):
+  - BQMFA
+  - BQMA7
+  - BQMJI
+  - SBKG
+  - SBKH
+  - BQMS
+  - BQMI
+  - BQMSA
+  - SBKW
+  - BQMSH
+  - SBKO
+  - PVOD
+  - PZXP
+  - PZKF
+  - PZSD
+  - TTSBC
+  - TVAI-B
+  - BQMWW
+  - PVOB
+  - PZSQ
+  - GGSC
+  - PZXR
+  - QVRM
+  - BQMRP
+  - TTAE-O
+  - POSK
+  - POKK
+  - POFK
+  - BQMWG
+  - PVOSC
+  - PVBCC
+  - PVSCD
+  - PZSA
+  - HHAV-O
+  - POKR
+  - GQMAC
+  - GQMWS
+  - GQMWJ
+  - GQWWF
+  - GQCWF
+  - TIXC
+  - QVKD
+  - HJKB
+  - HNKA
+  - HHKS
+  - HHKWC
+  - HHKZC
+  - QVRPC
+  - QVRQC
+  - QVRXC
+  - QVRC
+  - QVRA
+  - QVRJ
+  - TVRKC
+  - HHKH
+  - TVRR
+  - SSRL
+  - YOZE
+  - PP10
+  - ERFT
+  - TVZY
+  - TKZP
+  - HHYV
+  - QUSA
+  - BQMFJ
+  - BQMIN
+  - PHRYC
+  - PHRI
+  - SHKG
+  - PHPS
+  - XMLO
+  - TVZKC
+  - EEZF
+  - HNKBC
+  - BQMSP
+  - BQMHP
+  - PUST
+  - PUKH
+  - PUKT
+  - PUKTC
+  - CJXC
+  - PHPN
+  - KFKE
+  - TESSC
+  - GGYV
+  - GGYT
+  - PZRE
+  - TESN
+  - EESF
+  - QUYF
+  - WMPM
+  - ZMKE
+  - AMPF
+  - UBAC-B
+  - GGHC-O
+  - XEFK
+  - ZLSL
+

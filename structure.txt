@@ -1,0 +1,47 @@
+ai-solution/
+├── src/
+│   ├── config/
+│   │   ├── database.ts              ← MSSQL connection configuration
+│   │   └── postgres.ts              ← PostgreSQL connection configuration
+│   ├── services/
+│   │   ├── mssql.service.ts         ← MSSQL query execution service
+│   │   ├── postgres.service.ts      ← PostgreSQL query execution service
+│   │   └── comparison.service.ts    ← Data comparison service
+│   ├── data/
+│   │   ├── mssql-queries/
+│   │   │   ├── 01-top10-products.sql
+│   │   │   ├── product-count.sql
+│   │   │   ├── itineraries.sql
+│   │   │   ├── cancellation-policies.sql
+│   │   │   ├── related-products.sql
+│   │   │   ├── departures.sql
+│   │   │   └── pricing.sql
+│   │   └── postgres-queries/
+│   │       ├── 01-top10-products.sql
+│   │       ├── product-count.sql
+│   │       ├── itineraries.sql
+│   │       ├── cancellation-policies.sql
+│   │       ├── related-products.sql
+│   │       ├── departures.sql
+│   │       └── pricing.sql
+│   ├── output/
+│   │   ├── mssql-01-top10-products.json
+│   │   ├── postgres-01-top10-products.json
+│   │   ├── comparison-01-top10-products.json
+│   │   ├── mssql-results.json
+│   │   └── postgres-results.json
+│   └── app.ts                       ← Main entry point
+├── logs/
+│   └── comparison.log               ← Comparison results & logs
+├── requirements/                    ← PAPI-605 requirements documents
+├── documents/                       ← Source documents (PAPI-605)
+├── node_modules/                    ← Dependencies (not in repo)
+├── dist/                            ← Compiled output (not in repo)
+├── .env                             ← Environment variables (not in repo)
+├── .env.example                     ← Environment variables template
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── README.md
+└── structure.txt                    ← This file
